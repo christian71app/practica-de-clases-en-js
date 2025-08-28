@@ -19,7 +19,7 @@ function main() {
     console.log(titanic.getTitle());
     // console.log(titanic.title);  AL SER PRIVADO EL ATRIBUTO YA NO SE PUEDE ACCEDER A EL DIRECTAMENTE
     
-    
+    console.log("otro cambio");
 }
 
 main();
